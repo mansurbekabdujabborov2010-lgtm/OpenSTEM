@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OpenSTEM is a free, beginner-friendly learning hub for science, technology, engineering and mathematics.">
+  <title>OpenSTEM — Learn by exploring</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="OpenSTEM home"><span class="brand-mark">O</span> OpenSTEM</a>
+    <nav aria-label="Main navigation">
+      <a href="#learn">Explore</a><a href="#simulator">Simulator</a><a href="#about">About</a>
+      <a class="nav-cta" href="#learn">Start learning</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">SCIENCE · TECHNOLOGY · ENGINEERING · MATH</p>
+        <h1>Understand how the world <em>works.</em></h1>
+        <p class="hero-lede">A free learning space for curious students. Explore core ideas, experiment with simple simulations and build your problem-solving skills.</p>
+        <div class="hero-actions"><a class="button primary" href="#learn">Explore subjects</a><a class="text-link" href="#simulator">Try the simulation ↗</a></div>
+        <div class="hero-note"><span class="pulse"></span> Built for curious minds, at every starting point.</div>
+      </div>
+      <div class="hero-art" aria-label="Abstract illustration of science and engineering concepts">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="planet"><span>π</span></div><div class="float-card card-top">F = ma</div>
+        <div class="float-card card-bottom">E = mc²</div><div class="spark spark-a">✳</div><div class="spark spark-b">+</div>
+      </div>
+    </section>
+
+    <section class="section" id="learn">
+      <div class="section-heading"><div><p class="eyebrow">START EXPLORING</p><h2>Choose a field</h2></div><p>Start with the fundamentals, then follow your curiosity.</p></div>
+      <div class="subject-grid">
+        <article class="subject-card physics"><div class="subject-icon">◉</div><p class="card-kicker">01 / THE NATURAL WORLD</p><h3>Physics</h3><p>Explore motion, forces, energy, electricity and the rules behind everyday phenomena.</p><a href="#simulator">Explore physics ↗</a></article>
+        <article class="subject-card maths"><div class="subject-icon">∑</div><p class="card-kicker">02 / PATTERNS & LOGIC</p><h3>Mathematics</h3><p>Build confidence with algebra, geometry, functions and mathematical reasoning.</p><a href="#about">Explore mathematics ↗</a></article>
+        <article class="subject-card engineering"><div class="subject-icon">⌘</div><p class="card-kicker">03 / DESIGN & BUILD</p><h3>Engineering</h3><p>Discover how people turn scientific ideas into useful structures, machines and systems.</p><a href="#about">Explore engineering ↗</a></article>
+        <article class="subject-card computing"><div class="subject-icon">&lt;/&gt;</div><p class="card-kicker">04 / COMPUTATIONAL THINKING</p><h3>Computing</h3><p>Learn how algorithms, data and code help solve real problems.</p><a href="#about">Explore computing ↗</a></article>
+      </div>
+    </section>
+
+    <section class="sim-section" id="simulator">
+      <div class="sim-copy"><p class="eyebrow">INTERACTIVE LAB · PHYSICS</p><h2>Experiment with motion.</h2><p>Change the acceleration and time to see how velocity and distance change. This simplified model assumes constant acceleration from rest.</p><div class="formula">v = at <span>·</span> s = ½at²</div><p class="small-note">Try different values and observe the relationship. This is a learning model, not a full real-world motion simulator.</p></div>
+      <div class="sim-panel">
+        <div class="panel-top"><span>CONSTANT ACCELERATION</span><span class="live-dot">● LIVE MODEL</span></div>
+        <label for="acceleration">Acceleration <strong id="accel-value">2.0 m/s²</strong></label>
+        <input id="acceleration" type="range" min="0" max="10" step="0.5" value="2">
+        <label for="time">Time <strong id="time-value">5.0 s</strong></label>
+        <input id="time" type="range" min="0" max="10" step="0.5" value="5">
+        <div class="results"><div><span>FINAL VELOCITY</span><strong id="velocity">10.0 <small>m/s</small></strong></div><div><span>DISTANCE TRAVELLED</span><strong id="distance">25.0 <small>m</small></strong></div></div>
+        <div class="motion-track"><div class="track-line"></div><div class="motion-dot" id="motion-dot"></div><span>START</span><span>MODELLED MOTION</span></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div><p class="eyebrow">WHY OPENSTEM?</p><h2>Learning should be open to everyone.</h2></div>
+      <div class="about-copy"><p>OpenSTEM is an educational project designed to make STEM topics easier to approach through clear explanations and small interactive experiments.</p><p>The project is open source: learners and developers can suggest improvements, report errors and contribute new learning activities.</p><a class="button dark" href="https://github.com/" target="_blank" rel="noreferrer">Find us on GitHub ↗</a></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">O</span> OpenSTEM</a><p>Made for learning. Built in the open.</p><span>© <span id="year"></span> OpenSTEM · MIT License</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
